@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Aakritisudo/DSA_Solving/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aakritisudo/DSA_Solving/tree/master/1992-find-all-groups-of-farmland) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Depth-First Search
@@ -24,5 +25,10 @@ A collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Sliding Window
+|  |
+| ------- |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 <!---LeetCode Topics End-->
