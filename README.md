@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aakritisudo/DSA_Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aakritisudo/DSA_Solving/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aakritisudo/DSA_Solving/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aakritisudo/DSA_Solving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -55,4 +56,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aakritisudo/DSA_Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Aakritisudo/DSA_Solving/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Aakritisudo/DSA_Solving/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
