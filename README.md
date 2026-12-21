@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2104-sum-of-subarray-ranges](https://github.com/Aakritisudo/DSA_Solving/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aakritisudo/DSA_Solving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Depth-First Search
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Enumeration
 |  |
 | ------- |
+| [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Prefix Sum
 |  |
@@ -66,4 +68,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Aakritisudo/DSA_Solving/tree/master/2104-sum-of-subarray-ranges) |
+## Greedy
+|  |
+| ------- |
+| [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
+## Sorting
+|  |
+| ------- |
+| [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
 <!---LeetCode Topics End-->
