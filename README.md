@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Aakritisudo/DSA_Solving/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aakritisudo/DSA_Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aakritisudo/DSA_Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aakritisudo/DSA_Solving/tree/master/1992-find-all-groups-of-farmland) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aakritisudo/DSA_Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
 ## Hash Table
@@ -86,5 +88,10 @@ A collection of LeetCode questions to ace the coding interview!
 ## Counting
 |  |
 | ------- |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aakritisudo/DSA_Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aakritisudo/DSA_Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 <!---LeetCode Topics End-->
