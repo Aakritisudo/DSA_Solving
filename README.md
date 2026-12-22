@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aakritisudo/DSA_Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Aakritisudo/DSA_Solving/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -71,9 +72,19 @@ A collection of LeetCode questions to ace the coding interview!
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
 ## Sorting
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
