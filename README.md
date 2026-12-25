@@ -19,10 +19,12 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aakritisudo/DSA_Solving/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aakritisudo/DSA_Solving/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aakritisudo/DSA_Solving/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aakritisudo/DSA_Solving/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -96,5 +98,10 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aakritisudo/DSA_Solving/tree/master/0672-bulb-switcher-ii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aakritisudo/DSA_Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+## Math
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aakritisudo/DSA_Solving/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
