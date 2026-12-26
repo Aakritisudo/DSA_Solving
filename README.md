@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aakritisudo/DSA_Solving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Aakritisudo/DSA_Solving/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Depth-First Search
 |  |
@@ -85,11 +86,13 @@ A collection of LeetCode questions to ace the coding interview!
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aakritisudo/DSA_Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Aakritisudo/DSA_Solving/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/Aakritisudo/DSA_Solving/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aakritisudo/DSA_Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Aakritisudo/DSA_Solving/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -104,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Aakritisudo/DSA_Solving/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Aakritisudo/DSA_Solving/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
