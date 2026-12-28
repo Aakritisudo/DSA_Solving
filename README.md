@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3745-maximize-expression-of-three-elements](https://github.com/Aakritisudo/DSA_Solving/tree/master/3745-maximize-expression-of-three-elements) |
 | [3842-toggle-light-bulbs](https://github.com/Aakritisudo/DSA_Solving/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aakritisudo/DSA_Solving/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aakritisudo/DSA_Solving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aakritisudo/DSA_Solving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aakritisudo/DSA_Solving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
 | ------- |
